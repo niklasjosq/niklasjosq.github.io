@@ -12,7 +12,8 @@ English text is a translation held in an in-page dictionary, switched client-sid
 ## Pages
 
 - [Homepage](https://hegemann.tech/): Capabilities, services (for businesses and
-  for investors), selected work, tools, insights, research and patents, references, contact.
+  for investors), selected work, tools, side projects and ventures, insights, research and
+  patents, references, contact.
 - [AccountingCockpit](https://hegemann.tech/invoicer.html): Open-source bookkeeping
   software for German sole proprietors, built by the site owner for his own use. Explains why it
   exists, what it does, how to run it, and links to a clickable preview of the interface. The
@@ -36,6 +37,26 @@ The homepage lists two tools built in-house, both open source:
   upload, no server and no network request after the page loads. It lives in a separate
   repository, not on this site: <https://niklasjosq.github.io/opendiff/>, source (Apache-2.0)
   <https://github.com/niklasjosq/opendiff>, and it has its own `llms.txt`.
+
+## Side projects and ventures
+
+The homepage also lists two personal side projects and one venture. None of them is a client
+engagement or a service offered by Hegemann Technologies.
+
+- **DJ-Schule** — an interactive learning tool for children who want to become DJs. It drives an
+  AKAI APC mini mk2 controller directly over MIDI (no Ableton), generates all sounds in Python and
+  shows the pressed pads live in a browser UI; it also works with mouse or touch without the
+  hardware. It runs locally only, there is no hosted version. Source (MIT):
+  <https://github.com/niklasjosq/dj-schule>. Its README and interface are German.
+- **Games** — a small game platform for a home network: games written by the site owner's
+  children, plus a quiz, maths and vocabulary trainers and concentration exercises. It runs on a
+  Jetson Nano at home without internet, accounts or a database; there is no public instance.
+  Source (MIT): <https://github.com/niklasjosq/games>.
+- **Bundestakt** — <https://bundestakt.de>, a separate site that analyses every plenary session of
+  the German Bundestag: the full transcript, explained in plain language, with fact-checks and an
+  open methodology. Niklas Hegemann is a co-founder (tech and AI) and builds the AI pipeline that
+  reads each transcript and checks quotes against the original. Bundestakt is independent and not
+  affiliated with the Deutscher Bundestag; its analyses are AI-assisted and editorially reviewed.
 
 ## AccountingCockpit
 
