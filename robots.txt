@@ -15,6 +15,10 @@ Allow: /
 # would hide the noindex and could still leave a URL-only entry in search results.
 # Prefer /invoicer.html, which is the page written for human readers.
 
+# Build tooling and translation sources are not pages.
+Disallow: /tools/
+Disallow: /i18n/
+
 # Machine-readable site overview for AI agents:
 # https://hegemann.tech/llms.txt
 

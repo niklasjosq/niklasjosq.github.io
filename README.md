@@ -31,7 +31,7 @@ I offer specialized consulting and development services at the intersection of F
 
 This is a static website built with pure HTML, CSS, and JavaScript.
 
-*   `index.html`: Main landing page with multi-language support (DE/EN).
+*   `index.html`: Main landing page (German source; English at `en/index.html`, generated).
 *   `impressum.html`: Legal Notice (Imprint).
 *   `datenschutz.html`: Privacy Policy.
 *   `invoicer.html`: Page for AccountingCockpit — open-source bookkeeping for German
@@ -57,9 +57,29 @@ This is a static website built with pure HTML, CSS, and JavaScript.
 
 ## 🌍 Localization
 
-The site includes a lightweight, custom-built internationalization system (English/German).
-*   Language preference is saved to `localStorage`.
-*   Auto-detection logic is based on the user's browser language.
+German is the source language; English is published as separate static pages so that
+search engines see one language per URL.
+
+*   `index.html`, `invoicer.html`: German. Every translatable element carries `data-i18n="key"`.
+*   `i18n/<page>.en.json`: English text for those keys plus the English `<head>` metadata.
+*   `en/index.html`, `en/invoicer.html`: **generated** — do not edit by hand.
+*   Pages link to each other with `hreflang` (de, en, x-default → en) in `<head>` and in
+    `sitemap.xml`. The EN/DE button is a plain link; there is no automatic switching by
+    browser language (Googlebot renders as an English browser, so automatic switching made
+    Google index text different from the HTML). The site stores nothing in the browser.
+
+After changing a German page or an English dictionary:
+
+```bash
+pip install beautifulsoup4
+python3 tools/build_en.py           # regenerate en/*.html
+python3 tools/build_en.py --check   # exits 1 if en/ is stale
+```
+
+New text needs a `data-i18n` key on the element and the same key in `i18n/<page>.en.json`;
+the build fails on a missing key. Links to `/` and `/invoicer.html` become their English
+versions; other internal links keep pointing at the (German-only) root files.
+Update `<lastmod>` in `sitemap.xml` when content changes.
 
 ## 🛡 Features
 *   **Email Protection:** Custom Base64 encoding/decoding script to protect email addresses from spam bots.

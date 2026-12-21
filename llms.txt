@@ -6,8 +6,9 @@
 
 This file follows the llms.txt convention (https://llmstxt.org) to give AI agents an accurate,
 compact overview of this site. The site is a static, hand-written HTML site with no backend, no
-API and no tracking. Content is bilingual German/English; German is the source language and the
-English text is a translation held in an in-page dictionary, switched client-side.
+API and no tracking. Content is bilingual German/English, one language per URL: German pages sit at
+the site root (the source language), English versions under /en/ (e.g. https://hegemann.tech/en/,
+https://hegemann.tech/en/invoicer.html), linked with hreflang.
 
 ## Pages
 
@@ -23,7 +24,7 @@ English text is a translation held in an in-page dictionary, switched client-sid
 - [Impressum](https://hegemann.tech/impressum.html): Legal notice per § 5 TMG
   (German law). Contact address and responsible party.
 - [Datenschutzerklärung](https://hegemann.tech/datenschutz.html): Privacy policy.
-  Documents GitHub Pages hosting, the single functional local-storage value, and the prototype's
+  Documents GitHub Pages hosting, that the site sets no cookies and no local storage, and the prototype's
   data handling.
 
 ## Tools
